@@ -85,6 +85,21 @@ dependencies (the official MCP SDK and zod). Same tools, same JSON answers as th
 }
 ```
 
+With Docker instead of Node.js: the same server as the image [`yatmohq/mcp`](https://hub.docker.com/r/yatmohq/mcp) on
+Docker Hub (linux/amd64 and linux/arm64, built from the [Dockerfile](Dockerfile) of this repository).
+
+```json
+{
+  "mcpServers": {
+    "yatmo": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "-e", "LicenceKey", "yatmohq/mcp"],
+      "env": { "LicenceKey": "YOUR_YATMO_KEY" }
+    }
+  }
+}
+```
+
 From a clone: `npm install`, then `LicenceKey=YOUR_YATMO_KEY node src/index.js`. Tests: `npm test` (mapping checked on a
 real API answer). Listing the tools works without a key; a tool call without one returns a 401 envelope.
 
@@ -114,4 +129,4 @@ MIT licence for the files of this repository. Yatmo is a paid service for real e
 
 ## Directories
 
-The server is published in the [official MCP registry](https://registry.modelcontextprotocol.io) as `com.yatmo/yatmo` (`server.json` in this repository) and submitted to the Docker MCP Catalog, Smithery and mcp.so. In clients that read the registry, search for "yatmo" or "real estate".
+The server is published in the [official MCP registry](https://registry.modelcontextprotocol.io) as `com.yatmo/yatmo` (`server.json` in this repository), on Docker Hub as [`yatmohq/mcp`](https://hub.docker.com/r/yatmohq/mcp), and submitted to the Docker MCP Catalog, Smithery and mcp.so. In clients that read the registry, search for "yatmo" or "real estate".
