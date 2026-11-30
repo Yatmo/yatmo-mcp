@@ -3,7 +3,7 @@
   "name": "com.yatmo/yatmo",
   "title": "Yatmo neighbourhood data for real estate",
   "description": "Real estate neighbourhood data: nearest school, shops, transport with travel times, 25 countries.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://documentation.yatmo.com/mcp",
   "repository": {
     "url": "https://github.com/Yatmo/yatmo-mcp",
@@ -28,6 +28,22 @@
       "registryType": "npm",
       "identifier": "@yatmo/mcp",
       "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LicenceKey",
+          "description": "Your Yatmo key (https://yatmo.com).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "registryType": "oci",
+      "identifier": "docker.io/yatmohq/mcp:1.0.0",
+      "runtimeHint": "docker",
       "transport": {
         "type": "stdio"
       },
