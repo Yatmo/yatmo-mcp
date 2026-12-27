@@ -1,7 +1,7 @@
 {
   "name": "@yatmo/mcp",
-  "version": "1.0.0",
-  "description": "Yatmo MCP server (local stdio edition): neighbourhood data for AI assistants and agents. Nearest school, nursery, supermarket, public transport, train station and motorway with travel times around any property, in 25 countries.",
+  "version": "1.0.1",
+  "description": "Yatmo MCP server (local stdio edition): neighbourhood data for AI assistants and agents. Nearest school, nursery, supermarket, public transport, train station and motorway with travel times around any property, in 27 countries.",
   "type": "module",
   "bin": { "yatmo-mcp": "src/index.js" },
   "main": "src/index.js",

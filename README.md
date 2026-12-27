@@ -6,7 +6,7 @@
 [Yatmo](https://yatmo.com) exposes its neighbourhood intelligence to AI clients through a remote
 [MCP](https://modelcontextprotocol.io) server. Connect Claude, Cursor, VS Code or your own agent, and it can answer
 "what is around this property?" with real data: nearest school, nursery, supermarket, public transport, train station,
-motorway access, distances with travel times, and a quotable summary paragraph, in 25 countries.
+motorway access, distances with travel times, and a quotable summary paragraph, in 27 countries.
 
 Two ways to use it: the **hosted server** operated by Yatmo at `https://mcp.yatmo.com/mcp/v1` (Streamable HTTP, nothing to
 install), or the **local edition** in this repository (`npx -y @yatmo/mcp`, stdio), which exposes the same four tools and

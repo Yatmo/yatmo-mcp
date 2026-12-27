@@ -3,11 +3,11 @@
 
 export const LIMITS = { maxRadiusMeters: 3000, maxResults: 50, maxTextLength: 6000, timeoutMs: 15000 };
 
-export const LANGUAGES = new Set(["EN", "FR", "NL", "DE", "IT", "PT", "ES", "CA", "ZH", "HI", "AR", "RU", "JA", "EL", "HR", "MT", "SL", "SR", "TR", "BS", "CNR", "SQ", "BG"]);
-export const COUNTRIES = new Set(["BE", "FR", "NL", "LU", "DE", "CH", "ES", "IT", "PT", "UK", "IE", "AT", "CA", "GR", "MA", "AU", "HR", "MT", "SI", "RS", "CY", "BA", "ME", "BG", "AL"]);
+export const LANGUAGES = new Set(["EN", "FR", "NL", "DE", "IT", "PT", "ES", "CA", "ZH", "HI", "AR", "RU", "JA", "EL", "HR", "MT", "SL", "SR", "TR", "BS", "CNR", "SQ", "BG", "NO"]);
+export const COUNTRIES = new Set(["BE", "FR", "NL", "LU", "DE", "CH", "ES", "IT", "PT", "UK", "IE", "AT", "CA", "GR", "MA", "AU", "HR", "MT", "SI", "RS", "CY", "BA", "ME", "BG", "AL", "TN", "NO"]);
 
 // Per-country sub-type values (mirrored from the Yatmo country enums): Children nursery, Transports train / motorway.
-const NURSERY_ST = { BE: 4, FR: 5, NL: 6, LU: 4, DE: 1, CH: 6, ES: 4, IT: 6, PT: 4, UK: 6, IE: 4, AT: 4, CA: 4, GR: 4, MA: 5, AU: 4, HR: 4, MT: 1, SI: 1, RS: 1, CY: 1, BA: 1, ME: 1, BG: 1, AL: 1 };
+const NURSERY_ST = { BE: 4, FR: 5, NL: 6, LU: 4, DE: 1, CH: 6, ES: 4, IT: 6, PT: 4, UK: 6, IE: 4, AT: 4, CA: 4, GR: 4, MA: 5, AU: 4, HR: 4, MT: 1, SI: 1, RS: 1, CY: 1, BA: 1, ME: 1, BG: 1, AL: 1, TN: 5, NO: 1 };
 const TRAIN_ST = Object.fromEntries([...COUNTRIES].map((c) => [c, c === "FR" ? 5 : 4]));
 const MOTORWAY_ST = Object.fromEntries([...COUNTRIES].map((c) => [c, c === "FR" ? 6 : 5]));
 

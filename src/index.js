@@ -15,7 +15,7 @@ const { version } = JSON.parse(readFileSync(new URL("../package.json", import.me
 
 const server = new McpServer(
   { name: "yatmo", title: "Yatmo neighbourhood data for real estate", version },
-  { instructions: "Neighbourhood data around a property in 25 countries (BE, FR, NL, LU, DE, CH, ES, IT, PT, UK, IE, AT, CA, GR, MA, AU, HR, MT, SI, RS, CY, BA, ME, BG, AL). Pass the property coordinates, the country of the property and the answer language. Distances are network distances with the travel mode they were measured with." },
+  { instructions: "Neighbourhood data around a property in 27 countries (BE, FR, NL, LU, DE, CH, ES, IT, PT, UK, IE, AT, CA, GR, MA, AU, HR, MT, SI, RS, CY, BA, ME, BG, AL, TN, NO). Pass the property coordinates, the country of the property and the answer language. Distances are network distances with the travel mode they were measured with." },
 );
 
 const latitude = z.number().min(-90).max(90).describe("Latitude, -90..90");

@@ -21,7 +21,7 @@ LABEL org.opencontainers.image.title="Yatmo MCP server" \
       org.opencontainers.image.source="https://github.com/Yatmo/yatmo-mcp" \
       org.opencontainers.image.vendor="Yatmo" \
       org.opencontainers.image.licenses="MIT" \
-      org.opencontainers.image.version="1.0.0" \
+      org.opencontainers.image.version="1.0.1" \
       io.modelcontextprotocol.server.name="com.yatmo/yatmo"
 USER node
 ENTRYPOINT ["node", "src/index.js"]
